@@ -1,0 +1,355 @@
+/* CSS */
+
+*{   /* this will do all the text in one box */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {  /* changes the font and its spacing style */
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #111827;
+    line-height: 1.6;
+}
+
+.container {  /* header and main app section got styled */
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 8%;
+}
+
+header {   /* styled header */
+    background: #0f172a;
+    color: white;
+    padding: 20px 0;
+}
+
+.logo {   /* changed font styled of "Inspection Checklist App" */
+    font-size: 26px;
+}
+
+.hero {   /* styled "Inspection • Tracking • Project Progress" section */
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.hero-content {   /* styled Hero Section's content */
+    max-width: 750px;
+    margin: auto;
+}
+
+.badge {  /* styled Hero Section's badge text contents (main header one) */
+    display: inline-block;
+    background: rgba(250, 204, 21, 0.15);
+    color: #facc15;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.hero h2 {   /* styled Track Inspection Tasks Efficiently font */
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+
+.hero p {  /* styled hero paragraph's text after "Track Inspection Tasks Efficiently" */
+    font-size: 18px;
+}
+
+.app-section {  /* "Main App Section" got specing */
+    padding: 60px 0;
+}
+
+.task-input-box {  /* styled only first input box with add task button */
+    background: white;
+    padding: 24px;
+    border-radius: 14px;
+    display: flex;
+    gap: 14px;
+    box-shadow:  0 8px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 24px;
+}
+
+.task-input-box input {  /* styled only first input box and texts which will write here */
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.task-input-box input:focus {  /* when focus on first input box, it will get yellow border */
+    border-color: #facc15;
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.2);
+}
+
+.task-input-box button,
+.filter-btn,
+.delete-btn {    /* all add task and other filter buttons have been styled with the transition */
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.task-input-box button {  /* add task button has been styled */
+    background: #facc15;
+    color: #0f172a;
+    padding: 14px 22px;
+    font-size: 16px;
+}
+
+.task-input-box button:hover {  /* when cursor hover on the add task button it changes the color */
+    background: #eab308;
+}
+
+.filters-container {   /* this styled the filter buttons and clear All button */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    gap: 12px;
+    /* flex-wrap: wrap; */
+}
+
+.filters {   /* all filter buttons got styled by specing */
+    display: flex;
+    gap: 12px;
+    /* margin-bottom: 24px; */
+    flex-wrap: wrap;
+}
+
+.filter-btn {   /* all filter buttons like All, Completed, Pending are styled properly like bigger or smaller according to the text */
+    background: white;
+    color: #0f172a;
+    padding: 10px 18px;
+    border: 1px solid #e5e7eb;
+}
+
+#clearAllBtn {   /* clear All button styled */
+    background: #dc2626;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+    /* margin-left: auto; */
+}
+
+#clearAllBtn:hover {  /* clear All button styled while hover on it */
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+
+.filter-btn.active,
+.filter-btn:hover {  /* "All" "Completed" "Pending" button got highlighted */
+    background: #0f172a;
+    color: white;
+}
+
+.stats {   /* all three stats are columned and/or grid wise */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stats p {  /* all stats paragraphs are bordered and styled like buttons */
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.stats p {   /* stats card snimated while hover on them particluarly */
+    transition: 0.3s ease;
+}
+
+.stats p:hover {   /* stats card snimated while hover on them particluarly */
+    transform: translateY(-2px);
+}
+
+.stats span {   /* stats span numbers color got styled like total tasks="0" */
+    color: #ca8a04;
+}
+
+.empty-state {    /* "No inspection items added yet." styled */
+    background: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 14px;
+    color: #6b7280;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.task-list {   /* styled would be texts */
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.task-item {  /* added task items would be styled */
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+
+    animation: fadeSlideIn 0.4s ease;
+    transition: 0.3s ease;
+}
+
+.task-item:hover {   /* added task items would be styled, while hover on it */
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+@keyframes fadeSlideIn {  /* every new task card uses this animation. */
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.task-left {  /* added task would be styled in the card box */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-left input {   /* added task would be perfectly fitted or added in the card box */
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.task-text {
+    font-size: 16px;
+}
+
+.task-item.completed  .task-text {  /* when you checked the checkbox for task completion, it gave you line on the task so that it can be understand that this task has been completed */
+    text-decoration: line-through;
+    color: #6b7280;
+}
+
+.status {  /* showing status of the tasks */
+    font-size: 13px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 999px;
+}
+
+.status.pending {  /* whatever tasks are pending, it shows the pending button styled accordingly with the texts decoration */
+    background: #fef3c7;
+    color: #92400e;    
+}
+
+.status.completed {  /* whatever tasks are completed, it shows the pending button styled accordingly with the texts decoration */
+    background: #dcfce7;
+    color: #166534;
+}
+
+.delete-btn {  /* whatever tasks are deleted, it shows the pending button styled accordingly with the texts decoration */
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {  /* if you want to delete any particular tasks, and, when you hover on the button, it got highlighted */
+    background: #fecaca;
+}
+
+.task-input-box button:hover,
+.filter-btn:hover,
+.delete-btn:hover {   /* hover button animation or uplifted towards top */
+    transform: translateY(-2px);
+}
+
+footer {   /* footer styled according to header */
+    background: #0f172a;
+    color: #d1d5db;
+    padding: 24px 0;
+    margin-top: 60px;
+}
+
+.footer-content { /* footer content got centered */
+    text-align: center;
+}
+
+.footer-content p {   /* footer content's font size changed */
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {   /* mobile screen appearance according to screen sizes */
+    
+    .hero h2 {
+        font-size: 32px;
+    }
+    
+    .task-input-box {
+        flex-direction: column;
+    }
+
+    .task-input-box button {
+        width: 100%;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .filters-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filters {
+        justify-content: center;
+    }
+
+    #clearAllBtn {
+        width: 50%;
+        align-self: center;
+    }
+
+}
+
+@media (max-width: 480px) {   /* small mobile screen appearance according to screen sizes */
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 0 6%;
+    }
+
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inspection Checklist App</title>
+
+    <link rel="icon" href="images/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    
+    <!-- Header -->
+
+    <header>
+        <div class="container navbar">
+            <h1 class="logo">Inspection Checklist App</h1>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    
+    <section class="hero">
+        <div class="hero-content">
+            
+            <p class="badge">Inspection • Tracking • Project Progress</p>
+            
+            <h2>Track Inspection Tasks Efficiently</h2>
+
+            <p>
+                Manage inspection items, monitor project progress, and organize completed and pending tasks easily.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Main App Section -->
+
+    <section class="app-section">
+        <div class="container">
+
+            <!-- Input Area -->
+
+            <div class="task-input-box">
+                <input type="text" id="taskInput" placeholder="Add inspection item...">
+                <button id="addTaskBtn">➕ Add Task</button>
+            </div>
+
+            <!-- Filter Buttons -->
+             
+            <div class="filters-container">
+            
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="All">📋 All</button>
+                    <button class="filter-btn" data-filter="Completed">✅ Completed</button>
+                    <button class="filter-btn" data-filter="Pending">⏳ Pending</button>
+                </div>
+
+                <button id="clearAllBtn">🗑 Clear All</button>
+            
+            </div>
+
+            <!-- Stats -->
+
+            <div class="stats">
+                <p>Total Tasks: <span id="totalTasks">0</span></p>
+                <p>Completed: <span id="completedTasks">0</span></p>
+                <p>Pending: <span id="pendingTasks">0</span></p>
+            </div>
+
+            <!-- Empty State -->
+
+            <div class="empty-state">
+                <p>No inspection items added yet.</p>
+            </div>
+
+            <!-- Task List -->
+
+            <div class="task-list" id="taskList">
+                <!-- Tasks will appear here dynamically -->
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 Inspection Checklist App. Portfolio project by Nidhi Vadodariya.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
