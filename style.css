@@ -35,6 +35,15 @@ header {   /* styled header */
     font-size: 26px;
 }
 
+.logo a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo a:hover {
+    color: #facc15;
+}
+
 .hero {   /* styled "Inspection • Tracking • Project Progress" section */
     background: linear-gradient(135deg, #0f172a, #1e293b);
     color: white;
